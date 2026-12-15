@@ -27,7 +27,7 @@ jobs:
       packages: write
       id-token: write
       security-events: write
-    uses: WYRE-AI/reusable-workflows/.github/workflows/mcp-server-release.yml@fbc1e9864c3c591f0d76c46b1de750489614fe0b
+    uses: WYRE-AI/reusable-workflows/.github/workflows/mcp-server-release.yml@85387ad9e5f2038d362ad95d00eb97e737b0f5f9
     with:
       server-name: ncentral-mcp
       image-name: ghcr.io/wyre-ai/ncentral-mcp
